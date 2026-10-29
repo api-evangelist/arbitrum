@@ -1,4 +1,4 @@
-# Arbitrum (arbitrum)
+# Arbitrum
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,224 +66,147 @@
 
 Arbitrum is the Ethereum Layer 2 rollup ecosystem from Offchain Labs. It includes Arbitrum One (general-purpose rollup secured by Ethereum), Arbitrum Nova (AnyTrust chain for high-throughput, low-cost apps), Arbitrum Sepolia (testnet), and Arbitrum Orbit (settlement framework for custom L2 / L3 chains). Developers interact via standard Ethereum JSON-RPC, the Stylus SDK for Rust / C / C++ smart contracts, the Arbitrum SDK for cross-chain messaging and bridging, and the Arbitrum Bridge for canonical asset transfer between Ethereum and Arbitrum chains.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/arbitrum/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/arbitrum/refs/heads/main/apis.yml)
+**Areas:** Layer 2 · Ethereum · Rollup · JSON-RPC · Stylus · Nitro · Orbit · Bridge · Arbitrum · Real-Time
 
-## Tags
+## Arbitrum on APIs.io
 
-- Layer 2
-- Ethereum
-- Rollup
-- JSON-RPC
-- Stylus
-- Nitro
-- Orbit
-- Bridge
+Everything profiled for Arbitrum is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arbitrum/](https://apis.io/providers/arbitrum/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (10)
 
-- **Created:** 2026-05-23
-- **Modified:** 2026-05-29
+- [Arbitrum One JSON-RPC](https://apis.io/apis/arbitrum/one-rpc/) — Public Ethereum JSON-RPC endpoint for Arbitrum One mainnet (chain ID 42161), the flagship optimistic rollup secured directly by Ethereum L1. Supports…
+- [Arbitrum Nova JSON-RPC](https://apis.io/apis/arbitrum/nova-rpc/) — Public Ethereum JSON-RPC endpoint for Arbitrum Nova (chain ID 42170), an AnyTrust chain with a Data Availability Committee for high-throughput, low-cost…
+- [Arbitrum Sepolia JSON-RPC](https://apis.io/apis/arbitrum/sepolia-rpc/) — Public Ethereum JSON-RPC endpoint for the Arbitrum Sepolia testnet (chain ID 421614).
+- [Arbitrum Bridge](https://apis.io/apis/arbitrum/bridge/) — Canonical cross-chain bridge for transferring ETH and ERC-20 tokens between Ethereum L1, Arbitrum One, Arbitrum Nova, and connected Orbit chains. Bridge…
+- [Arbitrum SDK](https://apis.io/apis/arbitrum/sdk/) — Official TypeScript SDK (@arbitrum/sdk) for cross-chain interactions — building L1-to-L2 and L2-to-L1 messages, deposit and withdrawal flows, retryable…
+- [Stylus SDK (Rust)](https://apis.io/apis/arbitrum/stylus-sdk/) — Stylus lets developers write EVM-compatible smart contracts in Rust, C, and C++ that compile to WASM and run alongside Solidity contracts. The Rust SDK…
+- [Arbitrum Nitro](https://apis.io/apis/arbitrum/nitro/) — Open-source Nitro node implementation that runs Arbitrum One, Nova, and Orbit chains. Includes the sequencer, batch poster, validator, and a fork of go-…
+- [Arbitrum Orbit SDK](https://apis.io/apis/arbitrum/orbit-sdk/) — TypeScript SDK and tooling for deploying and operating Orbit chains — custom Arbitrum L2 / L3 chains that settle to Arbitrum One, Nova, or other Orbit chains.
+- [Arbiscan Block Explorer](https://apis.io/apis/arbitrum/arbiscan-explorer/) — Etherscan-family block explorer for Arbitrum One, Nova, and Sepolia with a public REST API for contracts, transactions, and addresses.
+- [Arbitrum JSON-RPC API](https://apis.io/apis/arbitrum/arbitrum-json-rpc-api/) — Ethereum-compatible JSON-RPC 2.0 endpoint
 
-## APIs
+### Published properties
 
-### Arbitrum One JSON-RPC
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Public Ethereum JSON-RPC endpoint for Arbitrum One mainnet (chain ID 42161), the flagship optimistic rollup secured directly by Ethereum L1. Supports standard eth_* methods plus Arbitrum-specific precompiles for L1 messaging, retryable tickets, and gas accounting. Public endpoint does not support WebSockets — production teams use Alchemy, QuickNode, Infura, Chainstack, or self-hosted Nitro nodes.
+#### AsyncAPI (1)
 
-- **Human URL:** [https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers](https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers)
-- **Base URL:** `https://arb1.arbitrum.io/rpc`
+Event-driven and webhook contracts.
 
-#### Tags
+- [Arbitrum Public WebSocket APIs](https://apis.io/asyncapis/arbitrum/arbitrum-asyncapi/)
 
-- JSON-RPC
-- Mainnet
-- Arbitrum One
+#### Event channels (7)
 
-#### Properties
+Individual events and webhooks the provider emits.
 
-- [Documentation](https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/arbitrum/refs/heads/main/asyncapi/arbitrum-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [eth_subscribe/logs](https://apis.io/channels/arbitrum/eth-subscribe-logs/)
+- [eth_subscribe/newHeads](https://apis.io/channels/arbitrum/eth-subscribe-newheads/)
+- [eth_subscribe/newPendingTransactions](https://apis.io/channels/arbitrum/eth-subscribe-newpendingtransactions/)
+- [eth_subscribe/syncing](https://apis.io/channels/arbitrum/eth-subscribe-syncing/)
+- [/feed/arb1](https://apis.io/channels/arbitrum/feed-arb1/)
+- [/feed/nova](https://apis.io/channels/arbitrum/feed-nova/)
+- [/feed/sepolia](https://apis.io/channels/arbitrum/feed-sepolia/)
 
-### Arbitrum Nova JSON-RPC
+#### Agentic access (1)
 
-Public Ethereum JSON-RPC endpoint for Arbitrum Nova (chain ID 42170), an AnyTrust chain with a Data Availability Committee for high-throughput, low-cost transactions suited to gaming and social apps.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers](https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers)
-- **Base URL:** `https://nova.arbitrum.io/rpc`
+- [Arbitrum Agentic Access](https://apis.io/agentic-access/arbitrum/arbitrum-agentic-access/)
 
-#### Tags
+#### Collections (2)
 
-- JSON-RPC
-- Nova
-- AnyTrust
+Postman and Open Collection request collections.
 
-#### Properties
+- [Arbitrum JSON-RPC API](https://apis.io/collections/arbitrum/open-arbitrum/)
+- [Arbitrum JSON-RPC API](https://apis.io/collections/arbitrum/open-arbitrum-json-rpc-api/)
 
-- [Documentation](https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/arbitrum/refs/heads/main/asyncapi/arbitrum-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Governance rules (1)
 
-### Arbitrum Sepolia JSON-RPC
+Spectral rulesets for the provider's contracts.
 
-Public Ethereum JSON-RPC endpoint for the Arbitrum Sepolia testnet (chain ID 421614).
+- [Arbitrum — asyncapi rules](https://apis.io/rules/arbitrum/arbitrum-asyncapi-spectral-rules/)
 
-- **Human URL:** [https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers](https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers)
-- **Base URL:** `https://sepolia-rollup.arbitrum.io/rpc`
+#### Security (1)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- JSON-RPC
-- Testnet
-- Sepolia
+- [Arbitrum Domain Security](https://apis.io/security/arbitrum/arbitrum-domain-security/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://docs.arbitrum.io/build-decentralized-apps/reference/node-providers)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/arbitrum/refs/heads/main/asyncapi/arbitrum-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published plans, tiers and prices.
 
-### Arbitrum Bridge
+- [Arbitrum Plans Pricing](https://apis.io/plans/arbitrum/arbitrum-plans-pricing/)
 
-Canonical cross-chain bridge for transferring ETH and ERC-20 tokens between Ethereum L1, Arbitrum One, Arbitrum Nova, and connected Orbit chains. Bridge operations and underlying token-bridge contracts are open-source.
+#### Rate limits (1)
 
-- **Human URL:** [https://bridge.arbitrum.io](https://bridge.arbitrum.io)
-- **Base URL:** `https://bridge.arbitrum.io`
+Published request limits.
 
-#### Tags
+- [Arbitrum Rate Limits](https://apis.io/rate-limits/arbitrum/arbitrum-rate-limits/)
 
-- Bridge
-- Cross-Chain
-- Canonical
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation](https://docs.arbitrum.io/arbitrum-bridge/quickstart)
-- [App](https://bridge.arbitrum.io)
-- [Repository](https://github.com/OffchainLabs/token-bridge-contracts)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Arbitrum Finops](https://apis.io/finops/arbitrum/arbitrum-finops/)
 
-### Arbitrum SDK
+## Where to find this API
 
-Official TypeScript SDK (@arbitrum/sdk) for cross-chain interactions — building L1-to-L2 and L2-to-L1 messages, deposit and withdrawal flows, retryable tickets, and gas estimation for Arbitrum chains.
-
-- **Human URL:** [https://docs.arbitrum.io/sdk](https://docs.arbitrum.io/sdk)
-- **Base URL:** `https://github.com/OffchainLabs/arbitrum-sdk`
-
-#### Tags
-
-- SDK
-- TypeScript
-- Cross-Chain
-
-#### Properties
-
-- [Documentation](https://docs.arbitrum.io/sdk)
-- [Repository](https://github.com/OffchainLabs/arbitrum-sdk)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Stylus SDK (Rust)
-
-Stylus lets developers write EVM-compatible smart contracts in Rust, C, and C++ that compile to WASM and run alongside Solidity contracts. The Rust SDK provides storage primitives, host I/O, and macros for ABI compatibility.
-
-- **Human URL:** [https://docs.arbitrum.io/stylus/gentle-introduction](https://docs.arbitrum.io/stylus/gentle-introduction)
-- **Base URL:** `https://github.com/OffchainLabs/stylus-sdk-rs`
-
-#### Tags
-
-- Stylus
-- SDK
-- Rust
-- WASM
-
-#### Properties
-
-- [Documentation](https://docs.arbitrum.io/stylus/gentle-introduction)
-- [Repository](https://github.com/OffchainLabs/stylus-sdk-rs)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Arbitrum Nitro
-
-Open-source Nitro node implementation that runs Arbitrum One, Nova, and Orbit chains. Includes the sequencer, batch poster, validator, and a fork of go- ethereum patched for Arbitrum's execution layer.
-
-- **Human URL:** [https://docs.arbitrum.io/how-arbitrum-works/inside-arbitrum-nitro](https://docs.arbitrum.io/how-arbitrum-works/inside-arbitrum-nitro)
-- **Base URL:** `https://github.com/OffchainLabs/nitro`
-
-#### Tags
-
-- Node
-- Nitro
-- Sequencer
-- Validator
-
-#### Properties
-
-- [Documentation](https://docs.arbitrum.io/how-arbitrum-works/inside-arbitrum-nitro)
-- [Repository](https://github.com/OffchainLabs/nitro)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Arbitrum Orbit SDK
-
-TypeScript SDK and tooling for deploying and operating Orbit chains — custom Arbitrum L2 / L3 chains that settle to Arbitrum One, Nova, or other Orbit chains.
-
-- **Human URL:** [https://docs.arbitrum.io/launch-orbit-chain/orbit-gentle-introduction](https://docs.arbitrum.io/launch-orbit-chain/orbit-gentle-introduction)
-- **Base URL:** `https://github.com/OffchainLabs/arbitrum-orbit-sdk`
-
-#### Tags
-
-- Orbit
-- SDK
-- Appchains
-
-#### Properties
-
-- [Documentation](https://docs.arbitrum.io/launch-orbit-chain/orbit-gentle-introduction)
-- [Repository](https://github.com/OffchainLabs/arbitrum-orbit-sdk)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Arbiscan Block Explorer
-
-Etherscan-family block explorer for Arbitrum One, Nova, and Sepolia with a public REST API for contracts, transactions, and addresses.
-
-- **Human URL:** [https://arbiscan.io](https://arbiscan.io)
-- **Base URL:** `https://api.arbiscan.io/api`
-
-#### Tags
-
-- Block Explorer
-- Arbiscan
-- API
-
-#### Properties
-
-- [Documentation](https://docs.arbiscan.io)
-- [Website](https://arbiscan.io)
-- [Postman Collection](collections/arbitrum.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/arbitrum.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://arbitrum.io)
-- [Foundation](https://arbitrum.foundation)
 - [Documentation](https://docs.arbitrum.io)
-- [Git Hub](https://github.com/OffchainLabs)
-- [Portal](https://portal.arbitrum.io)
-- [Bridge](https://bridge.arbitrum.io)
-- [Status](https://status.arbitrum.io)
-- [Twitter](https://x.com/arbitrum)
-- [Discord](https://discord.gg/arbitrum)
 - [Blog](https://medium.com/offchainlabs)
-- [L L Ms Txt](https://docs.arbitrum.io/llms.txt)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 29.8** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 55.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 5.3 |
+
+**Agent readiness 21.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arbitrum/](https://apis.io/providers/arbitrum/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Arbitrum: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/arbitrum/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
